@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-049: Proof of Efficacy Mapping to MITRE D3FEND™
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
